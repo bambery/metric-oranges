@@ -1,6 +1,6 @@
 # US Adjacencies, COVID Deaths Time Series, and Domestic Flight Routes
 
-This project uses COVID-19 death data as collected by Johns Hopkins University (henceforth referred to as "JHU"), which is available to the public on Github, and provides daily death counts by US region. The raw data set repository, JHU sources, and adjustments made to this data by JHU can be found in Appendix A2. The data as presented by JHU represents a daily cumulative total of deaths per region per day.
+This project uses COVID-19 death data as collected by Johns Hopkins University (henceforth referred to as "JHU"), which is available to the public on Github, and provides daily death counts by US region. The raw data set repository, JHU sources, and adjustments made to this data by JHU can be found in [Appendix A2](https://docs.google.com/document/d/1_DcsPpbk8-WekyRNpDN0htOQCxp5NIp5uk9T5acMc9E/edit?tab=t.0#heading=h.wvfk5fg9z06b). The data as presented by JHU represents a daily cumulative total of deaths per region per day.
 
 As the project ultimately depends on the JHU COVID-19 data set, the methodology used there sets the tone for the rest of the project. The JHU data is collected in the US by FIPS (described below), which roughly (but not exactly) divide the country into counties. This project specifically seeks to examine patterns of death along two primary transmission routes: adjacency via geography and adjacency via direct airline flight on a weekly death count schedule.
 
